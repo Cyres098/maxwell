@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3a2c1c"/><stop offset="60%" stop-color="#1a130d"/><stop offset="100%" stop-color="#0a0705"/></linearGradient>
+    <radialGradient id="v" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+  <filter id="gr"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+  <feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <g opacity="0.85">
+     <rect x="120" y="200" width="660" height="200" rx="8" fill="#5a4128" transform="rotate(-8 450 300)"/>
+     <rect x="150" y="480" width="640" height="200" rx="8" fill="#7a4e28" transform="rotate(5 450 580)"/>
+     <rect x="110" y="760" width="680" height="200" rx="8" fill="#3f2c1b" transform="rotate(-4 450 860)"/>
+   </g>
+  <rect width="900" height="1200" fill="url(#v)"/>
+  <rect width="900" height="1200" filter="url(#gr)" opacity="0.16"/>
+  
+</svg>

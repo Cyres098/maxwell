@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0908">
+  <title>Stitch Mien — Bags, Fabric, Appliqué & Fashion Accessories | Madina, Accra</title>
+  <meta name="description" content="Stitch Mien — a one-stop shop for all your fashion needs: bags, fabric, appliqué and all manner of fashion accessories. Madina, Accra, Ghana.">
+  <meta property="og:title" content="Stitch Mien — Bags, Fabric & Fashion Accessories">
+  <meta property="og:description" content="A one-stop shop for bags, fabric, appliqué and fashion accessories in Madina, Accra.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">STITCH <span>MIEN</span></a>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="materials.html">Materials</a>
+        <a href="laces.html">Laces</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="gift-cards.html">Gift Cards</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="cart-btn" id="cart-open" aria-label="Open order">
+          <span class="label">Order</span>
+          <span class="cart-btn__count" id="cart-count">0</span>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__bg"><img src="assets/hero/hero.jpg" alt="Cinematic studio portrait of a handcrafted leather bag" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='assets/hero/hero.svg'"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__bigtype" aria-hidden="true">STITCH MIEN</div>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow">Madina · Accra, Ghana</p>
+        <h1 class="display hero__title">Everything you need,<span class="script">beautifully stitched</span></h1>
+        <p class="hero__sub">A one-stop shop for bags, fabric, appliqué and all manner of fashion accessories — in the heart of Madina.</p>
+        <div class="hero__cta">
+          <a href="#shop" class="btn btn--solid">Shop the Collection <span class="arrow">→</span></a>
+          <a href="#about" class="btn btn--ghost">Our Craft</a>
+        </div>
+      </div>
+      <div class="viewer">
+        <div class="viewer__canvas" id="viewer-canvas"></div>
+        <div class="viewer__loading" id="viewer-loading">Loading viewer…</div>
+        <div class="viewer__hint" id="viewer-hint"><span class="dot"></span> Drag to rotate · 360°</div>
+      </div>
+    </div>
+    <a href="#shop" class="scroll-cue" aria-hidden="true"><span>Scroll</span><span class="scroll-cue__line"></span></a>
+  </section>
+
+  <!-- ===== SHOP / SLIDESHOW ===== -->
+  <section class="section" id="shop" data-shop="bags">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow reveal">The Collection</p>
+          <h2 class="display reveal" data-delay="1">Bags built to be<br>lived in</h2>
+        </div>
+        <div class="slider__nav reveal" data-delay="2">
+          <button class="slider__btn" data-slide="prev" aria-label="Previous">←</button>
+          <button class="slider__btn" data-slide="next" aria-label="Next">→</button>
+        </div>
+      </div>
+      <div class="slider">
+        <div class="slider__track"><!-- cards injected --></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES: materials / laces / accessories ===== -->
+  <section class="section section--stone">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow reveal">Beyond the bag</p>
+          <h2 class="display reveal" data-delay="1">Materials, laces<br>& accessories</h2>
+        </div>
+        <p class="section-lead reveal" data-delay="2">Cloth for traditional dresses, beautiful lace by the yard, and the accessories that finish the look.</p>
+      </div>
+      <div class="cats">
+        <a href="materials.html" class="cat reveal" id="materials">
+          <img src="assets/hero/materials.jpg" alt="Rolls of colourful African fabric" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/products/cat-materials.svg'">
+          <div><span class="cat__count">Kente · Ankara · Bazin</span><span class="cat__label">Materials</span></div>
+        </a>
+        <a href="laces.html" class="cat reveal" data-delay="1" id="laces">
+          <img src="assets/hero/laces.jpg" alt="Rolls of colourful lace fabric" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/products/cat-laces.svg'">
+          <div><span class="cat__count">Guipure · French · sequined</span><span class="cat__label">Laces</span></div>
+        </a>
+        <a href="accessories.html" class="cat reveal" data-delay="2" id="accessories">
+          <img src="assets/hero/accessories.jpg" alt="Leather wallets, straps and small goods" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/products/cat-accessories.svg'">
+          <div><span class="cat__count">Hardware & small goods</span><span class="cat__label">Accessories</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="about__media reveal"><img src="assets/products/atelier.jpg" alt="A Stitch Mien client in an elegant bespoke off-shoulder gown and green fascinator" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/products/atelier.svg'"></div>
+      <div class="reveal" data-delay="1">
+        <p class="eyebrow">The Store</p>
+        <h2 class="display" style="margin:14px 0 24px">One stop for all your fashion needs</h2>
+        <p class="muted">Stitch Mien is a one-stop fashion shop in Madina, Accra — bags, fabric, appliqué and all manner of fashion accessories, gathered under one roof.</p>
+        <p class="muted">From everyday carry to statement pieces, we help you find and finish the look. Come by the store, or reach us on WhatsApp and social.</p>
+        <div class="about__sig" data-brand-signature>Stitch Mien</div>
+        <p class="muted" style="font-size:.8rem;letter-spacing:.1em;text-transform:uppercase">Fashion accessories · Madina, Accra</p>
+        <div class="stats">
+          <div><div class="stat__n">5.0★</div><div class="stat__l">Google rating</div></div>
+          <div><div class="stat__n">One-stop</div><div class="stat__l">Bags · fabric · more</div></div>
+          <div><div class="stat__n">Madina</div><div class="stat__l">Accra, Ghana</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT & MAP ===== -->
+  <section class="section section--stone" id="contact">
+    <div class="container contact">
+      <div class="reveal">
+        <p class="eyebrow">Visit / Enquire</p>
+        <h2 class="display" style="margin:14px 0 20px">Come by the<br>store</h2>
+        <div class="contact__list">
+          <div class="contact__item"><div class="k">Phone</div><a class="v" data-brand-phone data-brand-phone-link href="#">—</a></div>
+          <div class="contact__item"><div class="k">Email</div><a class="v" data-brand-email data-brand-email-link href="#">—</a></div>
+          <div class="contact__item"><div class="k">Studio</div><div class="v" data-brand-address>—</div></div>
+        </div>
+        <div class="k" style="font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-bottom:8px">Follow</div>
+        <div class="socials">
+          <a data-brand-ig href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a data-brand-fb href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.4-3H14V4.3c0-.9.3-1.5 1.6-1.5H17V.1C16.6.06 15.6 0 14.6 0 12.3 0 11 1.4 11 3.9V6H8v3h3v9h3V9z"/></svg></a>
+          <a data-brand-tiktok href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.1 1.6 3.7 3.7 4v2.6c-1.4 0-2.7-.4-3.7-1.1v5.9c0 3.3-2.4 5.6-5.4 5.6S5 17.7 5 14.6c0-2.9 2.3-5.2 5.3-5.2.4 0 .7 0 1 .1v2.7c-.3-.1-.6-.2-1-.2-1.4 0-2.5 1.1-2.5 2.6s1.1 2.6 2.6 2.6 2.6-1.1 2.6-2.9V3H16z"/></svg></a>
+          <a data-brand-wa href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.9 1.4 1.9 2 .6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.7-.8c.2-.3.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2z"/></svg></a>
+        </div>
+        <div class="hours" id="hours"></div>
+      </div>
+      <div>
+        <div class="map reveal" id="map" data-delay="1"><!-- map injected --></div>
+        <form class="reveal" id="contact-form" data-delay="2" style="margin-top:24px">
+          <div class="field--row">
+            <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" required></div>
+            <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" required></div>
+          </div>
+          <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
+          <button class="btn btn--rust" id="contact-send" type="submit">Send message <span class="arrow">→</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">STITCH <span>MIEN</span></div>
+          <p class="muted">A one-stop shop for bags, fabric, appliqué and all manner of fashion accessories. Madina, Accra.</p>
+        </div>
+        <div class="footer__col"><h5>Shop</h5><a href="#shop">Bags</a><a href="materials.html">Materials</a><a href="laces.html">Laces</a><a href="accessories.html">Accessories</a><a href="gift-cards.html">Gift Cards</a></div>
+        <div class="footer__col"><h5>House</h5><a href="#about">Our Craft</a><a href="#contact">Visit</a><a href="#contact">Contact</a></div>
+        <div class="footer__col"><h5>Reach us</h5><a data-brand-phone data-brand-phone-link href="#">—</a><a data-brand-email data-brand-email-link href="#">—</a><a data-brand-wa href="#" target="_blank" rel="noopener">WhatsApp</a><a data-brand-ig href="#" target="_blank" rel="noopener">Instagram</a><a data-brand-fb href="#" target="_blank" rel="noopener">Facebook</a></div>
+      </div>
+      <div class="footer__bar">
+        <span>© <span data-year>2026</span> Stitch Mien. All rights reserved.</span>
+        <span>Bags · Fabric · Appliqué · Madina, Accra · <a href="admin.html" style="color:var(--stone)">Owner</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Your order">
+    <div class="drawer__head">
+      <span class="drawer__title">Your Order</span>
+      <button class="drawer__close" id="drawer-close" aria-label="Close">×</button>
+    </div>
+
+    <!-- Cart view -->
+    <div class="drawer__body" id="cart-view">
+      <div id="cart-items"></div>
+    </div>
+    <div class="drawer__foot" id="cart-foot" style="display:none">
+      <div class="gc-apply">
+        <input id="gc-code-input" placeholder="Gift card code" aria-label="Gift card code">
+        <button class="btn btn--ghost btn--sm" id="gc-apply-btn">Apply</button>
+      </div>
+      <div class="summary__row"><span>Subtotal</span><span id="sum-sub">$0</span></div>
+      <div class="summary__row discount" id="sum-gift-row" style="display:none"><span>Gift card</span><span id="sum-gift">$0</span></div>
+      <div class="summary__row total"><span>Total</span><span id="sum-total">$0</span></div>
+      <button class="btn btn--solid btn--block" id="go-checkout" style="margin-top:14px">Checkout <span class="arrow">→</span></button>
+    </div>
+
+    <!-- Checkout view -->
+    <div class="drawer__body checkout" id="checkout-view">
+      <button class="back-link" id="back-to-cart">← Back to order</button>
+      <form id="checkout-form">
+        <div class="field"><label for="o-name">Full name</label><input id="o-name" name="name" required></div>
+        <div class="field--row">
+          <div class="field"><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" required></div>
+          <div class="field"><label for="o-email">Email</label><input id="o-email" name="email" type="email" required></div>
+        </div>
+        <div class="field"><label for="o-address">Delivery address</label><textarea id="o-address" name="address" required></textarea></div>
+        <div class="field"><label for="o-notes">Notes (optional)</label><input id="o-notes" name="notes"></div>
+        <div class="field"><label for="o-birthday">Birthday (optional — for a little treat)</label><input id="o-birthday" name="birthday" type="date"></div>
+        <label class="consent"><input type="checkbox" name="consent" checked> Keep me in the Stitch Mien family — occasional check-ins &amp; festive offers.</label>
+        <div class="summary__row"><span>Subtotal</span><span id="co-sub">$0</span></div>
+        <div class="summary__row discount" id="co-gift-row" style="display:none"><span>Gift card</span><span id="co-gift">$0</span></div>
+        <div class="summary__row total" style="margin-bottom:16px"><span>Total</span><span id="co-total">$0</span></div>
+        <button class="btn btn--rust btn--block" id="place-order" type="submit">Place order</button>
+        <p class="muted" style="font-size:.74rem;text-align:center;margin-top:12px">Your order is sent straight to Stitch Mien on WhatsApp for confirmation.</p>
+      </form>
+    </div>
+  </aside>
+
+  <!-- ===== CHAT WIDGET ===== -->
+  <button class="chat-fab" id="chat-fab" aria-label="Chat with us">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 01-11.9 7.6L3 21l1.9-6.1A8.4 8.4 0 1121 11.5z"/></svg>
+  </button>
+  <div class="chat-panel" id="chat-panel" role="dialog" aria-label="Chat">
+    <div class="chat-panel__head">
+      <h4>Stitch Mien</h4>
+      <p><span class="online"></span> Typically replies within minutes</p>
+    </div>
+    <div class="chat-body" id="chat-body"></div>
+    <div class="chat-quick" id="chat-quick">
+      <button>Shipping?</button>
+      <button>Materials?</button>
+      <button>Gift cards?</button>
+      <button data-wa>Chat on WhatsApp</button>
+    </div>
+    <div class="chat-foot">
+      <input id="chat-input" placeholder="Type a message…" aria-label="Message">
+      <button id="chat-send" aria-label="Send"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/products.js"></script>
+  <script defer src="js/customers.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/viewer.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/giftcards.js"></script>
+  <script defer src="js/slideshow.js"></script>
+  <script defer src="js/chat.js"></script>
+</body>
+</html>

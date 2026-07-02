@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0908">
+  <title>Gift Cards — Stitch Mien | Madina, Accra</title>
+  <meta name="description" content="Give the gift of great style. Personalise a Stitch Mien gift card, delivered by email with a unique code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">STITCH <span>MIEN</span></a>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="index.html#shop">Shop</a>
+        <a href="materials.html">Materials</a>
+        <a href="laces.html">Laces</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="gift-cards.html">Gift Cards</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="cart-btn" id="cart-open" aria-label="Open order">
+          <span class="label">Order</span>
+          <span class="cart-btn__count" id="cart-count">0</span>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="gc-hero">
+    <div class="hero__bg"><img src="assets/hero/giftcard.svg" alt="Warm leather-toned backdrop"></div>
+    <div class="hero__overlay"></div>
+    <div class="container" style="position:relative;z-index:3;padding-top:var(--nav-h)">
+      <p class="eyebrow reveal">Stitch Mien</p>
+      <h1 class="display reveal" data-delay="1" style="font-size:clamp(2.6rem,7vw,5.5rem);margin:14px 0 18px">The gift of<br><span class="script" style="color:var(--tan);font-size:1.1em">great style</span></h1>
+      <p class="section-lead reveal" data-delay="2">Choose an amount, personalise the message, and we'll deliver a unique code — redeemable against anything in store.</p>
+    </div>
+  </section>
+
+  <!-- ===== BUILDER ===== -->
+  <section class="section">
+    <div class="container gc-grid">
+      <!-- Live preview -->
+      <div class="reveal">
+        <div class="gc-preview">
+          <div class="gc-preview__brand">STITCH MIEN</div>
+          <div class="gc-preview__amt" id="gcp-amount">$100</div>
+          <div class="gc-preview__msg" id="gcp-msg">A little something from Stitch Mien.</div>
+          <div class="gc-preview__foot"><span id="gcp-to">To —</span><span id="gcp-from">From —</span></div>
+        </div>
+        <p class="muted" style="font-size:.82rem;margin-top:16px;text-align:center">Preview updates as you personalise it.</p>
+
+        <!-- Balance checker -->
+        <div class="balance-check" style="margin-top:40px">
+          <p class="eyebrow" style="margin-bottom:14px">Check a balance</p>
+          <div class="gc-apply">
+            <input id="gc-balance-input" placeholder="SM-XXXX-XXXX" aria-label="Gift card code">
+            <button class="btn btn--ghost btn--sm" id="gc-balance-btn">Check</button>
+          </div>
+          <p id="gc-balance-out" style="display:none;margin-top:12px;font-size:.95rem"></p>
+        </div>
+      </div>
+
+      <!-- Purchase form -->
+      <div class="reveal" data-delay="1">
+        <form id="gc-form">
+          <p class="eyebrow" style="margin-bottom:14px">Amount</p>
+          <div class="tiers" id="gc-tiers"></div>
+          <div class="field" style="margin-top:10px">
+            <label for="gc-custom">Or a custom amount</label>
+            <input id="gc-custom" type="number" min="10" step="5" placeholder="e.g. 275">
+          </div>
+
+          <p class="eyebrow" style="margin:26px 0 14px">Personalise</p>
+          <div class="field--row">
+            <div class="field"><label for="gc-recipient">Recipient name</label><input id="gc-recipient" placeholder="Who's it for?"></div>
+            <div class="field"><label for="gc-sender">Your name</label><input id="gc-sender" placeholder="From"></div>
+          </div>
+          <div class="field"><label for="gc-message">Message</label><textarea id="gc-message" maxlength="140" placeholder="Add a personal note…"></textarea></div>
+          <div class="field--row">
+            <div class="field"><label for="gc-email">Your email</label><input id="gc-email" type="email" required placeholder="For the receipt & code"></div>
+            <div class="field"><label for="gc-deliver">Delivery date</label><input id="gc-deliver" type="date"></div>
+          </div>
+
+          <button class="btn btn--rust btn--block" id="gc-buy" type="submit" style="margin-top:8px">Purchase gift card <span class="arrow">→</span></button>
+          <p class="muted" style="font-size:.74rem;text-align:center;margin-top:12px">Secure checkout · code delivered by email</p>
+        </form>
+
+        <!-- Result -->
+        <div id="gc-result" style="display:none;margin-top:24px;padding:24px;border:1px solid var(--line-strong);border-radius:4px;text-align:center;background:var(--charcoal)">
+          <div class="confirm__check" style="margin-bottom:16px">✓</div>
+          <p class="muted">Gift card created for <strong id="gc-result-amt" style="color:var(--tan)">$0</strong></p>
+          <div class="confirm__code" id="gc-result-code" style="margin:10px 0"></div>
+          <p class="muted" style="font-size:.8rem">Share this code or apply it at checkout. A copy has been sent by email.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bar" style="border:0;padding-top:0">
+        <span>© <span data-year>2026</span> Stitch Mien. All rights reserved.</span>
+        <a href="index.html" style="color:var(--tan)">← Back to the store</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER (shared) ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Your order">
+    <div class="drawer__head">
+      <span class="drawer__title">Your Order</span>
+      <button class="drawer__close" id="drawer-close" aria-label="Close">×</button>
+    </div>
+    <div class="drawer__body" id="cart-view"><div id="cart-items"></div></div>
+    <div class="drawer__foot" id="cart-foot" style="display:none">
+      <div class="gc-apply">
+        <input id="gc-code-input" placeholder="Gift card code" aria-label="Gift card code">
+        <button class="btn btn--ghost btn--sm" id="gc-apply-btn">Apply</button>
+      </div>
+      <div class="summary__row"><span>Subtotal</span><span id="sum-sub">$0</span></div>
+      <div class="summary__row discount" id="sum-gift-row" style="display:none"><span>Gift card</span><span id="sum-gift">$0</span></div>
+      <div class="summary__row total"><span>Total</span><span id="sum-total">$0</span></div>
+      <button class="btn btn--solid btn--block" id="go-checkout" style="margin-top:14px">Checkout <span class="arrow">→</span></button>
+    </div>
+    <div class="drawer__body checkout" id="checkout-view">
+      <button class="back-link" id="back-to-cart">← Back to order</button>
+      <form id="checkout-form">
+        <div class="field"><label for="o-name">Full name</label><input id="o-name" name="name" required></div>
+        <div class="field--row">
+          <div class="field"><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" required></div>
+          <div class="field"><label for="o-email">Email</label><input id="o-email" name="email" type="email" required></div>
+        </div>
+        <div class="field"><label for="o-address">Delivery address</label><textarea id="o-address" name="address" required></textarea></div>
+        <div class="field"><label for="o-notes">Notes (optional)</label><input id="o-notes" name="notes"></div>
+        <div class="field"><label for="o-birthday">Birthday (optional — for a little treat)</label><input id="o-birthday" name="birthday" type="date"></div>
+        <label class="consent"><input type="checkbox" name="consent" checked> Keep me in the Stitch Mien family — occasional check-ins &amp; festive offers.</label>
+        <div class="summary__row"><span>Subtotal</span><span id="co-sub">$0</span></div>
+        <div class="summary__row discount" id="co-gift-row" style="display:none"><span>Gift card</span><span id="co-gift">$0</span></div>
+        <div class="summary__row total" style="margin-bottom:16px"><span>Total</span><span id="co-total">$0</span></div>
+        <button class="btn btn--rust btn--block" id="place-order" type="submit">Place order</button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- ===== CHAT WIDGET ===== -->
+  <button class="chat-fab" id="chat-fab" aria-label="Chat with us">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 01-11.9 7.6L3 21l1.9-6.1A8.4 8.4 0 1121 11.5z"/></svg>
+  </button>
+  <div class="chat-panel" id="chat-panel" role="dialog" aria-label="Chat">
+    <div class="chat-panel__head"><h4>Stitch Mien</h4><p><span class="online"></span> Typically replies within minutes</p></div>
+    <div class="chat-body" id="chat-body"></div>
+    <div class="chat-quick" id="chat-quick">
+      <button>Shipping?</button><button>Materials?</button><button>Gift cards?</button><button data-wa>Chat on WhatsApp</button>
+    </div>
+    <div class="chat-foot">
+      <input id="chat-input" placeholder="Type a message…" aria-label="Message">
+      <button id="chat-send" aria-label="Send"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/products.js"></script>
+  <script defer src="js/customers.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/giftcards.js"></script>
+  <script defer src="js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1280" viewBox="0 0 1920 1280">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1611"/><stop offset="55%" stop-color="#0d0b09"/><stop offset="100%" stop-color="#050403"/></linearGradient>
+    <radialGradient id="v" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+  <filter id="gr"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+  <feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1920" height="1280" fill="url(#g)"/>
+  <circle cx="1380" cy="520" r="520" fill="#2a2016" opacity="0.35"/>
+   
+  <g transform="translate(0,25.6)">
+    <ellipse cx="1360" cy="1006.048" rx="360" ry="36" fill="rgba(0,0,0,0.45)"/>
+    <path d="M1115.2,332.992 q0,-200.73600000000002 244.8,-200.73600000000002 q244.8,0 244.8,200.73600000000002"
+      fill="none" stroke="#c39a6b" stroke-width="21.599999999999998" opacity="0.9"/>
+    <rect x="1000" y="344.8" width="720" height="590.4" rx="43.199999999999996" fill="#5a4128"/>
+    <path d="M1000,392.03200000000004 h720 v188.928 q-360,82.656 -720,0 z" fill="#6b4d30"/>
+    <rect x="1324" y="545.5360000000001" width="72" height="86.39999999999999" rx="2" fill="#c39a6b"/>
+    <line x1="1028.8" y1="403.84000000000003" x2="1028.8" y2="781.6959999999999" stroke="rgba(0,0,0,0.25)" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <line x1="1691.2" y1="403.84000000000003" x2="1691.2" y2="781.6959999999999" stroke="rgba(0,0,0,0.25)" stroke-width="1.5" stroke-dasharray="3 4"/>
+  </g>
+  <rect width="1920" height="1280" fill="url(#v)"/>
+  <rect width="1920" height="1280" filter="url(#gr)" opacity="0.16"/>
+  
+</svg>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0908">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Owner Dashboard — Stitch Mien</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="nav scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">STITCH <span>MIEN</span></a>
+      <div class="nav__actions">
+        <a href="index.html" class="btn btn--ghost btn--sm">← Back to store</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section admin-head">
+    <div class="container">
+      <p class="eyebrow">Owner dashboard · private</p>
+      <h1 class="display" style="font-size:clamp(2rem,5vw,3.4rem);margin:12px 0 12px">Customer care</h1>
+      <p class="muted" style="max-width:64ch">Everyone who checks out and opts in is saved here on this device. Reach out with one tap — each message is pre-written and personalised. Nothing is sent automatically; you stay in control of what goes out.</p>
+
+      <div class="admin-stats" id="stats"></div>
+
+      <div class="admin-block">
+        <h2>Reach out this month</h2>
+        <p class="hint">Customers due for a check-in (not contacted in the last <span id="cadence">30</span> days), plus anyone with a birthday coming up. Tap WhatsApp or Email to send — we'll mark them as contacted.</p>
+        <div id="reach-list"></div>
+      </div>
+
+      <div class="admin-block">
+        <h2>Upcoming occasions</h2>
+        <p class="hint">Festivities in the next <span id="lookahead">14</span> days — a good reason to send everyone a warm hello.</p>
+        <div id="occasions" style="display:flex;gap:10px;flex-wrap:wrap"></div>
+      </div>
+
+      <div class="admin-block">
+        <h2>All customers</h2>
+        <div class="admin-toolbar">
+          <input id="search" class="field-input" placeholder="Search name / phone / email" aria-label="Search customers">
+          <button class="btn btn--ghost btn--sm" id="add-btn">+ Add customer</button>
+          <button class="btn btn--ghost btn--sm" id="csv-btn">Export CSV</button>
+          <span class="muted" id="count" style="font-size:.82rem"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr>
+              <th>Name</th><th>Phone</th><th>Email</th><th>Birthday</th><th>Orders</th><th>Spent</th><th>Consent</th><th>Last contact</th><th></th>
+            </tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="muted" style="font-size:.78rem;margin-top:20px">Data lives in this browser (localStorage). For a shared, secure, multi-device version with truly automatic sending, see the README — the templates and this ledger are backend-ready.</p>
+    </div>
+  </section>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/customers.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/admin.js"></script>
+</body>
+</html>
